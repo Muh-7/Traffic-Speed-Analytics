@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.mp4
+*.pt
+reports/
+speed/
+*.mp4
+*.pt
+speed/
+reports/
